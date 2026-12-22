@@ -102,11 +102,12 @@ export function AuthPage({ mode }: AuthPageProps) {
               open, deterministic formula—with zero black-box AI scoring.
             </p>
 
-            <div className="mt-10 border-t border-slate-200 pt-8">
-              <p className="text-xs font-medium text-slate-500">Weighted Gap Score Formula</p>
-              <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3.5 font-mono text-sm text-slate-800">
-                G = [ Σ w(i) · max(0, r(i) − s(i)) ] / [ Σ w(i) · r(i) ]
-              </div>
+            <div className="mt-8 border-t border-slate-200 pt-6">
+              <img
+                src="/pathpilot-hero.png"
+                alt="PathPilot Career Readiness"
+                className="w-full rounded-2xl border border-slate-200 shadow-md object-contain"
+              />
               <p className="mt-3 text-xs leading-relaxed text-slate-500">
                 Every score is clamped with max(0, r(i) − s(i)) so strengths in one skill never hide
                 critical gaps in another. Readiness equals 1 − G.
