@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot",
+  "description": "Personalised Career-Readiness & Skill-Gap Analysis Platform for Engineering Students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
